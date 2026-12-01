@@ -1,0 +1,19 @@
+[project]
+name = "nile-luganda-chat"
+version = "1.0.0"
+description = "Deterministic generator and strict validator for the Nile-Luganda-Chat dataset (Carthigan Research)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Carthigan Research", email = "research@carthigan.com" },
+]
+keywords = ["luganda", "luglish", "chat", "instruction-tuning", "east-africa", "uganda", "dataset"]
+dependencies = [
+    "pyarrow>=17.0.0",
+]
+
+[project.urls]
+Homepage = "https://carthigan.com/research"
+Dataset = "https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Chat"
+Repository = "https://github.com/Carthigan-Inc/nile-luganda-chat"
